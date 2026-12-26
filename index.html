@@ -12,11 +12,22 @@ h2{font-size:clamp(32px,5vw,56px);margin:12px 0 24px}.grid{display:grid;grid-tem
 .card h3{margin:8px 0}.muted{color:#94a3b8}ol li,ul li{margin:12px 0;font-size:18px}
 table{width:100%;border-collapse:collapse;background:#0e1626;border-radius:16px;overflow:hidden}th,td{padding:16px;text-align:left;border-bottom:1px solid #1e293b}th{color:#22c55e}
 footer{padding:50px 8vw;border-top:1px solid #1e293b;color:#94a3b8}a{color:#38bdf8}
+
+nav{position:fixed;top:0;left:0;right:0;display:flex;justify-content:space-between;padding:18px 8vw;background:#070b14cc;backdrop-filter:blur(12px);z-index:10}
+nav b{font-size:20px}nav a{margin-left:22px;color:#cbd5e1;text-decoration:none}
+.hero{position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,#22c55e33,transparent 70%);right:-150px;top:-150px;animation:float 8s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(40px)}}
+.card{transition:.3s}.card:hover{transform:translateY(-6px);border-color:#22c55e}
+.stats{display:flex;gap:40px;flex-wrap:wrap;margin-top:40px}.stats div b{font-size:36px;color:#22c55e;display:block}
+.marquee{overflow:hidden;white-space:nowrap;border-block:1px solid #1e293b;padding:16px 0;color:#64748b;letter-spacing:.2em}
+.marquee span{display:inline-block;animation:scroll 22s linear infinite}
+@keyframes scroll{to{transform:translateX(-50%)}}
 </style></head><body>
-<header class="hero"><div class="eyebrow">Performance Marketer · Meta Ads Specialist · Coimbatore</div>
+<nav><b>Janarthanan R</b><div><a href="#results">Results</a><a href="#workflow">Workflow</a><a href="#contact">Contact</a></div></nav><header class="hero"><div class="eyebrow">Performance Marketer · Meta Ads Specialist · Coimbatore</div>
 <h1>I TEST. I OPTIMIZE.<br><em>I SCALE WHAT WORKS.</em></h1>
 <p class="lead">I run performance marketing for a live D2C e-commerce store in India — creative testing, CPR discipline and budget scaling based only on data.</p>
-<p><a class="btn" href="#results">View Results</a></p></header>
+<p><a class="btn" href="#results">View Results</a></p><div class="stats"><div><b>₹49.01</b>Best CPR</div><div><b>3.98</b>ROAS</div><div><b>1 Year</b>E-commerce</div><div><b>Daily</b>Optimisation</div></div></header><div class="marquee"><span>META ADS ✦ PERFORMANCE MARKETING ✦ SHOPIFY ✦ CREATIVE TESTING ✦ GOOGLE ADS ✦ SEO ✦ GA4 ✦ META ADS ✦ PERFORMANCE MARKETING ✦ SHOPIFY ✦ CREATIVE TESTING ✦ GOOGLE ADS ✦ SEO ✦ GA4 ✦ </span></div>
 
 <section><div class="label">A little about me</div><h2>Data first. No emotional decisions.</h2>
 <p class="lead">I'm Janarthanan, a performance marketer with one year of hands-on e-commerce experience running Tickbasket end to end — product research, Shopify store, Meta advertising, fulfilment and COD operations.</p>
@@ -44,7 +55,7 @@ footer{padding:50px 8vw;border-top:1px solid #1e293b;color:#94a3b8}a{color:#38bd
 </table>
 <p class="muted">Ads Manager screenshots available on request.</p></section>
 
-<section><div class="label">My campaign workflow</div><h2>From test to scale.</h2><ol>
+<section id="workflow"><div class="label">My campaign workflow</div><h2>From test to scale.</h2><ol>
 <li>Research product demand and price anchors before spending.</li>
 <li>Launch one product per campaign with real video creative.</li>
 <li>Match audience geography and language to the creative.</li>
@@ -61,7 +72,7 @@ footer{padding:50px 8vw;border-top:1px solid #1e293b;color:#94a3b8}a{color:#38bd
 <div class="card"><h3>04 Scale</h3><p class="muted">Budget up only when CPR and stock allow.</p></div>
 </div></section>
 
-<footer><h2>Let's grow your brand.</h2>
+<footer id="contact"><h2>Let's grow your brand.</h2>
 <p>Janarthanan Ranganathan · Coimbatore<br>WhatsApp: +91 90808 06504<br>
 Store: <a href="https://tickbasket.com">tickbasket.com</a> · Instagram: <a href="https://instagram.com/tickbasket">@tickbasket</a> · <a href="https://instagram.com/r__jana___">@r__jana___</a> · GitHub: <a href="https://github.com/Janarthanan3907">Janarthanan3907</a></p></footer>
 </body></html>
